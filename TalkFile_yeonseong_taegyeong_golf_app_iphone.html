@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="도장깨기 기록" />
+  <meta name="theme-color" content="#020617" />
+  <title>연성 · 태경 도장깨기 기록</title>
+  <style>
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:linear-gradient(135deg,#fff1f2,#ecfdf5 50%,#eff6ff);color:#0f172a;padding-bottom:94px;-webkit-tap-highlight-color:transparent}button,input{font-family:inherit}.wrap{max-width:760px;margin:0 auto;padding:12px}.card{background:rgba(255,255,255,.9);border-radius:24px;padding:20px;margin-bottom:14px;box-shadow:0 18px 45px rgba(15,23,42,.1);backdrop-filter:blur(10px)}.pill{display:inline-flex;border-radius:999px;background:#ffe4e6;color:#be123c;padding:9px 14px;font-size:13px;font-weight:900;margin-bottom:10px}h1{margin:0 0 8px;font-size:28px;line-height:1.12;letter-spacing:-.04em}h2{margin:0 0 4px;font-size:21px;letter-spacing:-.03em}h3{margin:0 0 6px;font-size:18px}p{margin:0;color:#64748b;font-size:14px;line-height:1.55}.total{margin-top:16px;background:#020617;color:white;border-radius:22px;padding:16px;text-align:center}.small{color:#94a3b8;font-size:11px;font-weight:900}.total .small{color:rgba(255,255,255,.55)}.num{font-size:42px;font-weight:950;margin-top:4px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.player{padding:16px}.playerTop{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.playerName{font-size:21px;font-weight:950}.badge{background:#020617;color:white;border-radius:16px;padding:8px 10px;font-size:12px;font-weight:900;white-space:nowrap}.mini{background:#f8fafc;border-radius:17px;padding:12px 8px;text-align:center}.miniVal{font-size:22px;font-weight:950}.miniLab{margin-top:2px;color:#94a3b8;font-size:11px;font-weight:900}.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}.courseCount{background:#d1fae5;color:#047857;border-radius:16px;padding:8px 10px;font-size:12px;font-weight:900}.map{position:relative;height:320px;overflow:hidden;border-radius:24px;border:1px solid #d1fae5;background:#dff3f6;box-shadow:inset 0 0 35px rgba(15,23,42,.08)}.map svg{position:absolute;inset:0;width:100%;height:100%}.mapChip,.mapNote{position:absolute;background:rgba(255,255,255,.88);color:#475569;font-size:11px;font-weight:900;box-shadow:0 6px 14px rgba(15,23,42,.08)}.mapChip{right:14px;top:14px;border-radius:999px;padding:7px 10px}.mapNote{left:14px;bottom:14px;border-radius:17px;padding:10px 12px}.pin{position:absolute;transform:translate(-50%,-100%);border:0;background:transparent;padding:0;text-align:center}.pinNum{width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:50%;margin:0 auto;color:white;font-size:17px;font-weight:950;box-shadow:0 8px 18px rgba(15,23,42,.2);border:4px solid rgba(255,255,255,.82);background:#059669}.pin.sel .pinNum{background:#f43f5e;border-color:#ffe4e6}.pin.unknown .pinNum{background:#64748b}.pinLab{display:block;max-width:118px;margin-top:4px;background:rgba(255,255,255,.92);border-radius:999px;padding:5px 8px;font-size:10px;font-weight:900;color:#475569;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;box-shadow:0 4px 10px rgba(15,23,42,.08)}label{display:block;margin-bottom:14px}label span{display:block;margin-bottom:7px;font-size:13px;color:#334155;font-weight:900}label em{display:block;margin-top:7px;color:#94a3b8;font-size:11px;font-style:normal;font-weight:800;line-height:1.45}input{width:100%;min-height:48px;border:1px solid #d1fae5;background:rgba(236,253,245,.72);border-radius:18px;padding:12px 14px;font-size:16px;font-weight:800;outline:none;color:#0f172a}input:focus{border-color:#34d399;box-shadow:0 0 0 4px #d1fae5}.scoreInput{background:#f8fafc;border-radius:20px;padding:14px;margin-bottom:0}.scoreInput input{background:white;border-color:white;font-size:24px;font-weight:950}.primary,.ghost{width:100%;min-height:56px;border:0;border-radius:18px;font-size:16px;font-weight:950}.primary{margin-top:14px;background:#020617;color:white;box-shadow:0 14px 30px rgba(15,23,42,.2)}.ghost{margin-top:10px;background:#f8fafc;color:#64748b}.round{background:white;border:1px solid #f1f5f9;border-radius:22px;padding:15px;margin-bottom:10px;box-shadow:0 8px 18px rgba(15,23,42,.05)}.roundTop{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}.meta{display:flex;flex-wrap:wrap;gap:10px;color:#64748b;font-size:13px;font-weight:800}.del{border:0;background:#fff1f2;color:#e11d48;border-radius:14px;width:38px;height:38px;font-size:16px;flex:0 0 auto}.scoreBadge{border-radius:18px;padding:11px;background:#f8fafc;text-align:center}.scoreBadge.win{background:#ffe4e6;color:#be123c}.scoreName{font-size:11px;font-weight:950}.scoreVal{font-size:26px;font-weight:950}.scoreUnit{color:rgba(15,23,42,.45);font-size:11px;font-weight:900}.visit{background:#f8fafc;border-radius:18px;padding:13px;margin-bottom:9px}.visitTop{display:flex;justify-content:space-between;font-size:13px;font-weight:950;margin-bottom:8px}.bottom{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:10;display:block;text-align:center;text-decoration:none;color:white;background:#020617;border-radius:18px;padding:16px;font-weight:950;box-shadow:0 18px 45px rgba(15,23,42,.3)}@media(min-width:820px){body{padding:32px 16px}.wrap{padding:0}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}.total{width:150px;margin-top:0}.wide{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.map{height:430px}.bottom{display:none}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card hero">
+      <div>
+        <div class="pill">연성 · 태경 도장깨기 기록</div>
+        <h1>라운드를 예쁘게 남겨요</h1>
+        <p>골프장과 날짜는 한 번만 입력하고, 연선과 태경의 타수는 각각 따로 저장합니다.</p>
+      </div>
+      <div class="total"><div class="small">총 라운드</div><div id="total" class="num">0</div></div>
+    </section>
+
+    <section id="stats" class="grid2"></section>
+
+    <section class="wide">
+      <div class="card">
+        <div class="head"><div><h2>도장깨기 맵</h2><p>서울·경기·강원 골프장이 지형 느낌으로 표시됩니다.</p></div><div id="courseCount" class="courseCount">0곳</div></div>
+        <div id="map" class="map">
+          <svg viewBox="0 0 100 100">
+            <defs><linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ecfccb"/><stop offset="52%" stop-color="#bbf7d0"/><stop offset="100%" stop-color="#86efac"/></linearGradient><linearGradient id="mount" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#d9f99d"/><stop offset="100%" stop-color="#65a30d"/></linearGradient></defs>
+            <rect width="100" height="100" fill="#dff3f6"/>
+            <path d="M79 6 C85 10 90 20 89 31 C88 44 94 52 91 64 C88 75 78 85 68 91 L53 96 C44 94 39 85 35 77 C30 68 19 65 14 56 C8 45 12 30 21 22 C31 13 43 15 53 10 C62 5 71 1 79 6Z" fill="url(#land)"/>
+            <path d="M68 10 C78 19 80 29 76 39 C72 50 76 59 70 70 C65 78 61 83 57 92 L70 89 C80 81 88 73 91 63 C94 52 88 43 89 31 C90 20 85 10 79 6 C75 4 71 6 68 10Z" fill="url(#mount)" opacity=".34"/>
+            <path d="M21 22 C13 30 8 45 14 56 C19 65 30 68 35 77 C37 82 40 87 44 91 L50 80 C45 70 42 60 43 51 C44 41 39 32 31 27 C28 25 24 23 21 22Z" fill="#bfdbfe" opacity=".42"/>
+            <text x="24" y="48" font-size="4" font-weight="800" fill="#334155">서울</text><text x="34" y="61" font-size="4" font-weight="800" fill="#334155">경기</text><text x="65" y="45" font-size="4" font-weight="800" fill="#334155">강원</text><text x="80" y="45" font-size="3" font-weight="800" fill="#0284c7">동해</text>
+          </svg>
+          <div class="mapChip">서울 · 경기 · 강원</div>
+          <div id="mapNote" class="mapNote">등록된 위치 0곳</div>
+        </div>
+      </div>
+      <div id="detail" class="card"></div>
+    </section>
+
+    <section id="add-round" class="wide">
+      <div class="card">
+        <div class="head"><div><h2>라운드 추가</h2><p>골프장 1곳에 두 사람 점수를 함께 입력하세요.</p></div><div class="badge">＋</div></div>
+        <label><span>골프장</span><input id="course" type="text" placeholder="예: 라비에벨 CC, 샌드파인 GC"><em>알려진 골프장은 서울·경기·강원 지도 위치에 표시되고, 새 골프장은 임시 핀으로 표시됩니다.</em></label>
+        <label><span>날짜</span><input id="date" type="date"></label>
+        <div class="grid2">
+          <label class="scoreInput"><span>🌷 연선 타수</span><input id="ys" type="number" min="50" max="140" value="92"></label>
+          <label class="scoreInput"><span>🌿 태경 타수</span><input id="tg" type="number" min="50" max="140" value="86"></label>
+        </div>
+        <button id="add" class="primary">함께 기록 남기기</button>
+        <button id="reset" class="ghost">샘플 기록으로 초기화</button>
+      </div>
+      <div class="card">
+        <div class="head"><div><h2>라운드 이력</h2><p>한 라운드에 두 사람의 점수가 함께 표시됩니다.</p></div><div class="badge" style="background:#fef3c7;color:#b45309">🏆</div></div>
+        <div id="list"></div>
+      </div>
+    </section>
+  </main>
+  <a class="bottom" href="#add-round">＋ 라운드 기록하기</a>
+
+<script>
+const PLAYERS=["연선","태경"];
+const LOC={
+"태릉 골프장":{x:31,y:45,area:"서울 노원",region:"서울"},"남부 골프연습장":{x:29,y:51,area:"서울 서초",region:"서울"},"서원밸리 CC":{x:20,y:32,area:"경기 파주",region:"경기"},"베어크리크 골프클럽":{x:39,y:29,area:"경기 포천",region:"경기"},"일동레이크 GC":{x:42,y:26,area:"경기 포천",region:"경기"},"몽베르 CC":{x:44,y:24,area:"경기 포천",region:"경기"},"포천힐스 CC":{x:40,y:34,area:"경기 포천",region:"경기"},"크리스탈밸리 CC":{x:48,y:35,area:"경기 가평",region:"경기"},"아난티 클럽 서울":{x:47,y:38,area:"경기 가평",region:"경기"},"레이크사이드 CC":{x:37,y:57,area:"경기 용인",region:"경기"},"남서울 컨트리클럽":{x:31,y:52,area:"경기 성남",region:"경기"},"뉴서울 컨트리클럽":{x:34,y:55,area:"경기 광주",region:"경기"},"아시아나 CC":{x:39,y:58,area:"경기 용인",region:"경기"},"이천 마이다스 CC":{x:44,y:66,area:"경기 이천",region:"경기"},"캐슬파인 골프클럽":{x:49,y:72,area:"경기 여주",region:"경기"},"자유 CC":{x:51,y:72,area:"경기 여주",region:"경기"},"솔모로 CC":{x:47,y:70,area:"경기 여주",region:"경기"},"블루헤런 GC":{x:50,y:68,area:"경기 여주",region:"경기"},"신안 CC":{x:34,y:67,area:"경기 안성",region:"경기"},"라비에벨 CC":{x:62,y:42,area:"강원 춘천",region:"강원"},"제이드팰리스 GC":{x:55,y:39,area:"강원 춘천",region:"강원"},"오너스 GC":{x:64,y:39,area:"강원 춘천",region:"강원"},"엘리시안 강촌 CC":{x:55,y:42,area:"강원 춘천",region:"강원"},"휘슬링락 CC":{x:64,y:46,area:"강원 춘천",region:"강원"},"오크밸리 CC":{x:61,y:67,area:"강원 원주",region:"강원"},"센추리21 CC":{x:64,y:70,area:"강원 원주",region:"강원"},"동원썬밸리 CC":{x:61,y:72,area:"강원 횡성",region:"강원"},"벨라스톤 CC":{x:67,y:67,area:"강원 횡성",region:"강원"},"샌드파인 GC":{x:82,y:48,area:"강원 강릉",region:"강원"},"메이플비치 골프앤리조트":{x:84,y:52,area:"강원 강릉",region:"강원"},"설해원 CC":{x:78,y:34,area:"강원 양양",region:"강원"},"파인리즈 CC":{x:75,y:28,area:"강원 고성",region:"강원"},"알펜시아 CC":{x:76,y:61,area:"강원 평창",region:"강원"},"용평 GC":{x:77,y:62,area:"강원 평창",region:"강원"}
+};
+const SEED=[{id:1,course:"레이크사이드 CC",date:"2026-05-02",scores:{연선:92,태경:86}},{id:2,course:"서원밸리 CC",date:"2026-04-21",scores:{연선:95,태경:89}},{id:3,course:"라비에벨 CC",date:"2026-03-30",scores:{연선:93,태경:88}},{id:4,course:"샌드파인 GC",date:"2026-03-15",scores:{연선:94,태경:90}}];
+let rounds=load(), selected="레이크사이드 CC";
+document.getElementById("date").value=new Date().toISOString().slice(0,10);
+document.getElementById("add").onclick=addRound;
+document.getElementById("reset").onclick=()=>{if(confirm("샘플 기록으로 초기화할까요?")){rounds=[...SEED];save();selected="레이크사이드 CC";render();}};
+function load(){try{return JSON.parse(localStorage.getItem("golfRoundsApp"))||[...SEED]}catch{return[...SEED]}}
+function save(){localStorage.setItem("golfRoundsApp",JSON.stringify(rounds))}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function compact(t){return String(t).split(" ").join("").toLowerCase()}
+function point(name){let n=compact(name),keys=Object.keys(LOC);for(const k of keys)if(compact(k)===n)return LOC[k];for(const k of keys){let t=compact(k);if(n.includes(t)||t.includes(n))return LOC[k]}let h=0;for(let i=0;i<name.length;i++)h=name.charCodeAt(i)+((h<<5)-h);return{x:24+Math.abs(h%58),y:24+Math.abs((h>>3)%52),area:"직접 입력 위치",region:"미지정"}}
+function score(r,p){return Number(r.scores?.[p]||0)}
+function stats(p){let arr=rounds.map(r=>score(r,p)).filter(Boolean);if(!arr.length)return{count:0,avg:"-",best:"-"};return{count:arr.length,avg:(arr.reduce((a,b)=>a+b,0)/arr.length).toFixed(1),best:Math.min(...arr)}}
+function visits(){let g={};rounds.forEach(r=>{if(!g[r.course])g[r.course]={course:r.course,count:0,rounds:[],...point(r.course)};g[r.course].count++;g[r.course].rounds.push(r)});return Object.values(g).sort((a,b)=>b.count-a.count)}
+function mini(label,value){return `<div class="mini"><div class="miniVal">${value}</div><div class="miniLab">${label}</div></div>`}
+function badge(name,val,win=false){return `<div class="scoreBadge ${win?'win':''}"><div class="scoreName">${win?'WIN ':''}${name}</div><div class="scoreVal">${val}</div><div class="scoreUnit">타</div></div>`}
+function renderStats(){let ys=stats("연선"),tg=stats("태경");document.getElementById("total").textContent=rounds.length;document.getElementById("stats").innerHTML=`<div class="card player"><div class="playerTop"><div><div class="small">PLAYER</div><div class="playerName">🌷 연선</div></div><div class="badge">${ys.count}회</div></div><div class="grid2">${mini("평균 타수",ys.avg)}${mini("베스트",ys.best)}</div></div><div class="card player"><div class="playerTop"><div><div class="small">PLAYER</div><div class="playerName">🌿 태경</div></div><div class="badge">${tg.count}회</div></div><div class="grid2">${mini("평균 타수",tg.avg)}${mini("베스트",tg.best)}</div></div>`}
+function renderMap(){let vs=visits(),map=document.getElementById("map");map.querySelectorAll(".pin").forEach(x=>x.remove());document.getElementById("courseCount").textContent=vs.length+"곳";document.getElementById("mapNote").textContent="등록된 위치 "+vs.filter(v=>v.region!=="미지정").length+"곳 · 직접 입력도 핀 표시";vs.forEach((v,i)=>{let b=document.createElement("button");b.className=`pin ${v.course===selected?'sel':''} ${v.region==='미지정'?'unknown':''}`;b.style.left=v.x+"%";b.style.top=v.y+"%";b.innerHTML=`<span class="pinNum">${i+1}</span><span class="pinLab">${esc(v.course)}</span>`;b.onclick=()=>{selected=v.course;render()};map.appendChild(b)})}
+function renderDetail(){let v=visits().find(x=>x.course===selected)||visits()[0];if(!v){document.getElementById("detail").innerHTML="";return}let best=Math.min(...v.rounds.flatMap(r=>PLAYERS.map(p=>score(r,p))));let rows=[...v.rounds].sort((a,b)=>b.date.localeCompare(a.date)).map(r=>`<div class="visit"><div class="visitTop"><strong>${r.date}</strong><span>18홀</span></div><div class="grid2">${badge("연선",score(r,"연선"))}${badge("태경",score(r,"태경"))}</div></div>`).join("");document.getElementById("detail").innerHTML=`<div class="pill" style="background:#e0f2fe;color:#0369a1">${esc(v.area)} · ${v.count}회 방문</div><h2>${esc(v.course)}</h2><p>이 골프장에서 남긴 기록</p><div class="grid2" style="margin:14px 0">${mini("방문 횟수",v.count)}${mini("최저 타수",best)}</div>${rows}`}
+function renderList(){document.getElementById("list").innerHTML=[...rounds].sort((a,b)=>b.date.localeCompare(a.date)).map(r=>{let y=score(r,"연선"),t=score(r,"태경"),w=y===t?"동점":y<t?"연선":"태경";return `<div class="round" onclick="selectCourse('${esc(r.course).replaceAll("&#39;","\'")}')"><div class="roundTop"><div><h3>${esc(r.course)}</h3><div class="meta"><span>📅 ${esc(r.date)}</span><span>⛳ 18홀</span><span>🗺️ 지도에서 보기</span></div></div><button class="del" onclick="event.stopPropagation();delRound(${r.id})">🗑️</button></div><div class="grid2">${badge("연선",y,w==="연선")}${badge("태경",t,w==="태경")}</div></div>`}).join("")}
+function selectCourse(c){selected=c;render();document.getElementById("map").scrollIntoView({behavior:"smooth",block:"center"})}
+function delRound(id){rounds=rounds.filter(r=>r.id!==id);save();render()}
+function addRound(){let c=document.getElementById("course").value.trim(),d=document.getElementById("date").value,y=Number(document.getElementById("ys").value),t=Number(document.getElementById("tg").value);if(!c||!d||!y||!t){alert("골프장, 날짜, 두 사람 타수를 모두 입력해주세요.");return}rounds.unshift({id:Date.now(),course:c,date:d,scores:{연선:y,태경:t}});selected=c;save();document.getElementById("course").value="";document.getElementById("ys").value=92;document.getElementById("tg").value=86;render()}
+function render(){renderStats();renderMap();renderDetail();renderList()}
+render();
+</script>
+</body>
+</html>
